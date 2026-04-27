@@ -1,0 +1,785 @@
+article {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+h1 {
+	color: #6941e1;
+	font-size: 20px;
+	position: absolute;
+	top: 0.5%;
+	left: 40%;
+}
+
+p {
+	text-orientation: upright;
+	writing-mode: vertical-rl;
+}
+
+.a {
+	background-color:#f4f3ef;
+	box-sizing: border-box;
+	border: 15px solid #de964e;
+	width: 100vw;
+	height: 33vh;
+	position: absolute;
+	top: 0%;
+	left: 0;
+	z-index: -1;
+}
+
+/*초코*/
+.hee0 {
+	background-color:#b25900;
+	width: 10vw;
+	height: 25vh;
+	position: absolute;
+	top: 10%;
+	left: 5%;
+}
+
+.chzhp {
+	position: absolute;
+	top: 15%;
+	left: 5%;
+	z-index: +1;
+	color: wheat;
+}
+
+.chzh {
+	background-color:#260d02;
+	width: 10vw;
+	height: 20vh;
+	position: absolute;
+	top: 10%;
+	left: 5%;
+	color: wheat;
+}
+
+/*페레로*/
+.hee1 {
+	background-color:#b25900;
+	width: 10vw;
+	height: 25vh;
+	position: absolute;
+	top: 10%;
+	left: 25%;
+}
+
+.vvp {
+	position: absolute;
+	top: 15%;
+	left: 25%;
+	z-index: +1;
+	color: wheat;
+}
+
+.vv {
+	background-color:#481e04;
+	width: 10vw;
+	height: 20vh;
+	position: absolute;
+	top: 10%;
+	left: 25%;
+	color: wheat;
+}
+
+/*솔티바닐라*/
+.hee2 {
+	background-color:#b25900;
+	width: 10vw;
+	height: 25vh;
+	position: absolute;
+	top: 10%;
+	left: 45%;
+}
+
+.chhp {
+	position: absolute;
+	top: 13%;
+	left: 46.5%;
+	z-index: +1;
+}
+
+.chh {
+	background-color: rgba(207, 104, 2);
+	border-radius: 0 80% 0 80%;
+	width: 6vw;
+	height: 15vh;
+	position: absolute;
+	top: 25%;
+	left: 47%;
+}
+
+/*황치즈*/
+.hee3 {
+	background-color:#b25900;
+	width: 10vw;
+	height: 25vh;
+	position: absolute;
+	top: 10%;
+	left: 65%;
+}
+
+.ghkdp {
+	position: absolute;
+	top: 15%;
+	left: 65%;
+	z-index: +1;
+}
+
+.ghkd {
+	background-color:#fbcb1c;
+	width: 10vw;
+	height: 20vh;
+	position: absolute;
+	top: 10%;
+	left: 65%;
+}
+
+/*얼그레이*/
+.hee4 {
+	background-color:#b25900;
+	width: 10vw;
+	height: 25vh;
+	position: absolute;
+	top: 10%;
+	left: 85%;
+}
+
+.djfp {
+	position: absolute;
+	top: 15%;
+	left: 85%;
+	z-index: +1;
+}
+
+.djf {
+	background-color:#fcf4d9;
+	width: 10vw;
+	height: 20vh;
+	position: absolute;
+	top: 10%;
+	left: 85%;
+}
+
+.b {
+	background-color:#f4f3ef;
+	box-sizing: border-box;
+	border: 15px solid #de964e;
+	width: 100vw;
+	height: 34vh;
+	position: absolute;
+	top: 33%;
+	left: 0;
+}
+
+/*페레로갈레트*/
+.frro {
+	background-color:#e08104;
+	width: 10vw;
+	height: 10vw;
+	border-radius: 50%;
+	position: absolute;
+	top: 25%;
+	left: 5%;
+}
+
+.frro1 {
+	background-color:#291413;
+	width: 8vw;
+	height: 8vw;
+	border-radius: 50%;
+	position: absolute;
+	top: 30%;
+	left: 6%;
+	color: wheat;
+	z-index: +1;
+}
+
+/*갈레트브루통*/
+.gr {
+	background-color:#e08104;
+	width: 10vw;
+	height: 10vw;
+	border-radius: 50%;
+	position: absolute;
+	top: 25%;
+	left: 17%;
+}
+
+.gr1 {
+	background-color:#d96d02;
+	width: 8vw;
+	height: 8vw;
+	border-radius: 50%;
+	position: absolute;
+	top: 30%;
+	left: 18%;
+	z-index: +1;
+}
+
+.r {
+	background-color:#c35f18;
+	width: 8vw;
+	height: 9vw;
+	border-radius: 50%;
+	position: absolute;
+	top: 25%;
+	left: 33%;
+}
+
+.r1 {
+	background-color:#fcf4e8;
+	width: 5vw;
+	height: 6vw;
+	border-radius: 50%;
+	position: absolute;
+	top: 32%;
+	left: 34.5%;
+	z-index: +1;
+}
+
+.mrt {
+	background-color:#c35f18;
+	width: 8vw;
+	height: 9vw;
+	border-radius: 50%;
+	position: absolute;
+	top: 25%;
+	left: 43%;
+}
+
+.mrt1 {
+	background-color:#b7c557;
+	width: 5vw;
+	height: 6vw;
+	border-radius: 50%;
+	position: absolute;
+	top: 32%;
+	left: 44.5%;
+	z-index: +1;
+}
+
+.plle {
+	background-color:#c35f18;
+	width: 8vw;
+	height: 9vw;
+	border-radius: 50%;
+	position: absolute;
+	top: 25%;
+	left: 53%;
+}
+
+.plle1 {
+	background-color:#482e2d;
+	width: 5vw;
+	height: 6vw;
+	border-radius: 50%;
+	position: absolute;
+	top: 32%;
+	left: 54.5%;
+	z-index: +1;
+	color: wheat;
+}
+
+.c {
+	background-color:#f4f3ef;
+	box-sizing: border-box;
+	border: 15px solid #de964e;
+	width: 35vw;
+	height: 34vh;
+	position: absolute;
+	top: 33%;
+	right: 0;
+}
+
+.pp {
+	background-color:#f7a726;
+	width: 7vw;
+	height: 7vw;
+	border-radius: 50%;
+	position: absolute;
+	top: 6%;
+	left: 15%;
+}
+
+.co {
+	background-color:#f7a726;
+	width: 7vw;
+	height: 7vw;
+	border-radius: 50%;
+	position: absolute;
+	top: 6%;
+	right: 15%;
+}
+
+.co1 {
+	background-color: rgba(88,56,43,0.8);
+	width: 1.5vw;
+	height: 1.5vw;
+	border-radius: 50%;
+	position: absolute;
+	top: 6%;
+	right: 19%;
+}
+
+.co2 {
+	background-color: rgba(88,56,43,0.8);
+	width: 1.5vw;
+	height: 1.5vw;
+	border-radius: 50%;
+	position: absolute;
+	top: 30%;
+	right: 20%;
+}
+
+.co3 {
+	background-color: rgba(88,56,43,0.8);
+	width: 1.5vw;
+	height: 1.5vw;
+	border-radius: 50%;
+	position: absolute;
+	top: 10%;
+	right: 29%;
+}
+
+.co4 {
+	background-color: rgba(88,56,43,0.8);
+	width: 1.5vw;
+	height: 1.5vw;
+	border-radius: 50%;
+	position: absolute;
+	top: 23%;
+	right: 30%;
+}
+
+.rr {
+	background-color:#f7a726;
+	width: 7vw;
+	height: 7vw;
+	border-radius: 50%;
+	position: absolute;
+	bottom: 6%;
+	right: 15%;
+}
+
+.rr1 {
+	background-color:#fcfaed;
+	width: 5vw;
+	height: 5vw;
+	border-radius: 50%;
+	position: absolute;
+	bottom: 9%;
+	right: 18.5%;
+	z-index: +1;
+}
+
+.st {
+	background-color:#f7a726;
+	width: 7vw;
+	height: 7vw;
+	border-radius: 50%;
+	position: absolute;
+	bottom: 6%;
+	left: 15%;
+}
+
+.st1 {
+	background-color:#821f16;
+	width: 5vw;
+	height: 5vw;
+	border-radius: 50%;
+	position: absolute;
+	bottom: 9%;
+	left: 18.5%;
+	z-index: +1;
+	color: wheat;
+}
+
+.d {
+	background-color:#f4f3ef;
+	box-sizing: border-box;
+	border: 15px solid #de964e;
+	width: 100vw;
+	height: 33vh;
+	position: absolute;
+	bottom: 0%;
+	left: 0;
+}
+
+/*무화과*/
+.loo0 {
+	background-color:#b25900;
+	width: 10vw;
+	height: 25vh;
+	position: absolute;
+	top: 10%;
+	left: 5%;
+}
+
+.woop {
+	position: absolute;
+	top: 20%;
+	left: 5%;
+	z-index: +1;
+	color: wheat;
+}
+
+.woo {
+	background-color:#8e2505;
+	width: 4vw;
+	height: 5vh;
+	border-radius: 50%;
+	position: absolute;
+	top: 13%;
+	left: 4.5%;
+}
+
+.woo1 {
+	background-color:#8e2505;
+	width: 4vw;
+	height: 5vh;
+	border-radius: 50%;
+	position: absolute;
+	top: 25%;
+	left: 12%;
+}
+
+.woo2 {
+	background-color: rgba(142,37,5);
+	width: 3vw;
+	height: 2vh;
+	border-radius: 50%;
+	position: absolute;
+	top: 35%;
+	left: 7%;
+}
+
+.woo3 {
+	background-color: rgba(142,37,5);
+	width: 5vw;
+	height: 4vh;
+	border-radius: 50%;
+	position: absolute;
+	top: 50%;
+	left: 9%;
+}
+
+.woo4 {
+	background-color: rgba(142,37,5);
+	width: 4vw;
+	height: 5vh;
+	border-radius: 50%;
+	position: absolute;
+	top: 67%;
+	left: 4.5%;
+}
+
+.woo5 {
+	background-color: rgba(142,37,5);
+	width: 4vw;
+	height: 5vh;
+	border-radius: 50%;
+	position: absolute;
+	top: 79%;
+	left: 11%;
+}
+
+/*마카다미아*/
+.loo1 {
+	background-color:#b25900;
+	width: 10vw;
+	height: 25vh;
+	position: absolute;
+	top: 10%;
+	left: 25%;
+}
+
+.marp {
+	position: absolute;
+	top: 20%;
+	left: 25%;
+	z-index: +1;
+}
+
+.mar {
+	background-color:#fead61;
+	width: 4vw;
+	height: 5vh;
+	border-radius: 50%;
+	position: absolute;
+	top: 13%;
+	left: 24.5%;
+}
+
+.mar1 {
+	background-color:#fead61;
+	width: 4vw;
+	height: 5vh;
+	border-radius: 50%;
+	position: absolute;
+	top: 25%;
+	left: 33%;
+}
+
+.mar2 {
+	background-color: rgba(254,173,97);
+	width: 3vw;
+	height: 2vh;
+	border-radius: 50%;
+	position: absolute;
+	top: 35%;
+	left: 27%;
+}
+
+.mar3 {
+	background-color: rgba(254,173,97);
+	width: 5vw;
+	height: 4vh;
+	border-radius: 50%;
+	position: absolute;
+	top: 50%;
+	left: 29%;
+}
+
+.mar4 {
+	background-color: rgba(254,173,97);
+	width: 4vw;
+	height: 5vh;
+	border-radius: 50%;
+	position: absolute;
+	top: 67%;
+	left: 24.5%;
+}
+
+.mar5 {
+	background-color: rgba(254,173,97);
+	width: 4vw;
+	height: 5vh;
+	border-radius: 50%;
+	position: absolute;
+	top: 79%;
+	left: 31%;
+}
+
+/*발로나*/
+.loo2 {
+	background-color:#b25900;
+	width: 10vw;
+	height: 25vh;
+	position: absolute;
+	top: 10%;
+	left: 45%;
+}
+
+.barp {
+	position: absolute;
+	top: 15%;
+	left: 45%;
+	z-index: +1;
+	color: wheat;
+}
+
+.bar {
+	background-color:#3c1d1a;
+	 width: 8vw;
+	 height: 2vh;
+	 position: absolute;
+	 top: 20%;
+	 left: 46%;
+}
+
+.bar1 {
+	background-color:#3c1d1a;
+	 width: 8vw;
+	 height: 2vh;
+	 position: absolute;
+	 top: 35%;
+	 left: 46%;
+}
+
+.bar2 {
+	background-color: rgba(60,29,26);
+	 width: 8vw;
+	 height: 2vh;
+	 position: absolute;
+	 top: 50%;
+	 left: 46%;
+}
+
+.bar3 {
+	background-color:#3c1d1a;
+	 width: 8vw;
+	 height: 2vh;
+	 position: absolute;
+	 top: 65%;
+	 left: 46%;
+}
+
+.bar4 {
+	background-color:#3c1d1a;
+	 width: 8vw;
+	 height: 2vh;
+	 position: absolute;
+	 top: 80%;
+	 left: 46%;
+}
+
+/*아몬드*/
+.loo3 {
+	background-color:#b25900;
+	width: 10vw;
+	height: 25vh;
+	position: absolute;
+	top: 10%;
+	left: 65%;
+}
+
+.aaap {
+	position: absolute;
+	top: 20%;
+	left: 65%;
+	z-index: +1;
+	color: wheat;
+}
+
+.aaa {
+	background-color:#de6102;
+	width: 4vw;
+	height: 5vh;
+	border-radius: 50% 0 50% 0;
+	position: absolute;
+	top: 13%;
+	left: 64.5%;
+}
+
+.aaa1 {
+	background-color:#de6102;
+	width: 4vw;
+	height: 5vh;
+	border-radius: 50% 0 50% 0;
+	position: absolute;
+	top: 25%;
+	left: 73%;
+}
+
+.aaa2 {
+	background-color: rgba(222,97,2);
+	width: 3vw;
+	height: 2vh;
+	border-radius: 50% 0 50% 0;
+	position: absolute;
+	top: 35%;
+	left: 67%;
+}
+
+.aaa3 {
+	background-color: rgba(222,97,2);
+	width: 5vw;
+	height: 4vh;
+	border-radius: 50% 0 50% 0;
+	position: absolute;
+	top: 50%;
+	left: 69%;
+}
+
+.aaa4 {
+	background-color: rgba(222,97,2);
+	width: 4vw;
+	height: 5vh;
+	border-radius: 50% 0 50% 0;
+	position: absolute;
+	top: 67%;
+	left: 64.5%;
+}
+
+.aaa5 {
+	background-color: rgba(222,97,2);
+	width: 4vw;
+	height: 5vh;
+	border-radius: 50% 0 50% 0;
+	position: absolute;
+	top: 79%;
+	left: 71%;
+}
+
+
+/*호두*/
+.loo4 {
+	background-color:#b25900;
+	width: 10vw;
+	height: 25vh;
+	position: absolute;
+	top: 10%;
+	left: 85%;
+}
+
+.hoop {
+	position: absolute;
+	top: 20%;
+	left: 85%;
+	z-index: +1;
+	color: wheat;
+}
+
+.hoo {
+	background-color:#600e00;
+	width: 4vw;
+	height: 5vh;
+	border-radius: 50%;
+	position: absolute;
+	top: 13%;
+	left: 84.5%;
+}
+
+.hoo1 {
+	background-color:#600e00;
+	width: 4vw;
+	height: 5vh;
+	border-radius: 50%;
+	position: absolute;
+	top: 25%;
+	left: 92%;
+}
+
+.hoo2 {
+	background-color: rgba(96,14,0);
+	width: 3vw;
+	height: 2vh;
+	border-radius: 50%;
+	position: absolute;
+	top: 35%;
+	left: 87%;
+}
+
+.hoo3 {
+	background-color: rgba(96,14,0);
+	width: 5vw;
+	height: 4vh;
+	border-radius: 50%;
+	position: absolute;
+	top: 50%;
+	left: 89%;
+}
+
+.hoo4 {
+	background-color: rgba(96,14,0);
+	width: 4vw;
+	height: 5vh;
+	border-radius: 50%;
+	position: absolute;
+	top: 67%;
+	left: 84.5%;
+}
+
+.hoo5 {
+	background-color: rgba(96,14,0);
+	width: 4vw;
+	height: 5vh;
+	border-radius: 50%;
+	position: absolute;
+	top: 79%;
+	left: 91%;
+}
